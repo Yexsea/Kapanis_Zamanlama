@@ -51,7 +51,7 @@ int main(){
 	
 	string a;
 	cout<<"Kapatma işlemini iptal etmek için 'k'  tuşuna basın"<<endl;
-	while (a!="+"){
+	while (a!="k"){
 		
 	a = getch();
 	
@@ -61,6 +61,6 @@ int main(){
 		break;
 		}
 	}
-	
+	system("pause");
 	return 0;
 }
